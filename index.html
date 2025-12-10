@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Assignment3</title>
+</head>
+<body>
+    
+    <header  >
+        <h1>Hello</h1>
+    </header>
+    <section id="color">
+        <div class="container">
+            <div class="box" id="red" onclick="change_color(this)" >red</div>
+            <div class="box" id="blue" onclick="change_color(this)">blue</div>
+            <div class="box" id="green" onclick="change_color(this)">green</div>
+            <div class="box" id="yellow" onclick="change_color(this)">yellow</div>
+        </div>  
+    </section>
+    <section id="greet">
+        <div class="container2">
+            
+            <input type="text" id="name" placeholder="Enter your name" required onkeydown="check_enter(event)">
+            <button class="btn-greet" id="btn-greet" onclick="fun_greet()" ><p>Greet</p></button>
+            
+            
+        </div>
+        
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

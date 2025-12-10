@@ -1,0 +1,40 @@
+*{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+header{
+    
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+}
+
+.box{
+    margin:30px 10px;
+    width:100px;
+    height:100px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border:2px solid rgba(0, 0, 0, 0.44)
+}
+
+.container2{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+}
+input,.btn-greet{
+    padding:10px 20px;
+}
